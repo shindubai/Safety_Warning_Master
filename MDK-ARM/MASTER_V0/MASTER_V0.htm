@@ -3,7 +3,7 @@
 <title>Static Call Graph - [MASTER_V0\MASTER_V0.axf]</title></head>
 <body><HR>
 <H1>Static Call Graph for image MASTER_V0\MASTER_V0.axf</H1><HR>
-<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060750: Last Updated: Fri Mar 13 14:18:21 2026
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 5060750: Last Updated: Tue Mar 31 10:40:01 2026
 <BR><P>
 <H3>Maximum Stack Usage =        324 bytes + Unknown(Functions without stacksize, Cycles, Untraceable Function Pointers)</H3><H3>
 Call chain for Maximum Stack Depth:</H3>
@@ -1156,8 +1156,8 @@ Global Symbols
 <LI><a href="#[b3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SPI_EndRxTransaction
 <LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
 </UL>
-<BR>[Called By]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 
 <P><STRONG><a name="[b4]"></a>HAL_SPI_Transmit</STRONG> (Thumb, 358 bytes, Stack size 40 bytes, stm32f1xx_hal_spi.o(i.HAL_SPI_Transmit))
@@ -1167,10 +1167,10 @@ Global Symbols
 <LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
 </UL>
 <BR>[Called By]<UL><LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_transmit_rx_ack_pld
-<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
-<LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_spec_cmd
-<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
+<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_spec_cmd
+<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 
 <P><STRONG><a name="[b2]"></a>HAL_SPI_TransmitReceive</STRONG> (Thumb, 496 bytes, Stack size 56 bytes, stm32f1xx_hal_spi.o(i.HAL_SPI_TransmitReceive))
@@ -1180,7 +1180,7 @@ Global Symbols
 <LI><a href="#[a2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GetTick
 </UL>
 <BR>[Called By]<UL><LI><a href="#[b1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_SPI_Receive
-<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
 </UL>
 
 <P><STRONG><a name="[a8]"></a>HAL_SYSTICK_Config</STRONG> (Thumb, 40 bytes, Stack size 8 bytes, stm32f1xx_hal_cortex.o(i.HAL_SYSTICK_Config))
@@ -1330,24 +1330,24 @@ Global Symbols
 <BR><BR>[Calls]<UL><LI><a href="#[9e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GPIO_WritePin
 </UL>
 <BR>[Called By]<UL><LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_transmit_rx_ack_pld
-<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
-<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
-<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
-<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
-<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_rx
+<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
+<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
+<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_rx
 </UL>
 
 <P><STRONG><a name="[de]"></a>csn_low</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, nrf24.o(i.csn_low))
 <BR><BR>[Calls]<UL><LI><a href="#[9e]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_GPIO_WritePin
 </UL>
 <BR>[Called By]<UL><LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_transmit_rx_ack_pld
-<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
-<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
-<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
-<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
-<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_rx
+<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
+<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
+<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_rx
 </UL>
 
 <P><STRONG><a name="[df]"></a>mPrint</STRONG> (Thumb, 40 bytes, Stack size 88 bytes, main.o(i.mPrint))
@@ -1360,13 +1360,14 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[6f]"></a>main</STRONG> (Thumb, 656 bytes, Stack size 24 bytes, main.o(i.main))
+<P><STRONG><a name="[6f]"></a>main</STRONG> (Thumb, 682 bytes, Stack size 24 bytes, main.o(i.main))
 <BR><BR>[Stack]<UL><LI>Max Depth = 240 + Unknown Stack Size
 <LI>Call Chain = main &rArr; mPrint &rArr; vsnprintf &rArr; _printf_char_common &rArr; __printf
 </UL>
 <BR>[Calls]<UL><LI><a href="#[ce]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_transmit_rx_ack_pld
-<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
-<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
+<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
+<LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
+<LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
 <LI><a href="#[d6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;SetConnectionLED
 <LI><a href="#[b6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_UART_Init
 <LI><a href="#[a4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_Init
@@ -1388,8 +1389,8 @@ Global Symbols
 <P><STRONG><a name="[cc]"></a>nrf24_auto_ack</STRONG> (Thumb, 58 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_auto_ack))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_auto_ack &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1397,8 +1398,8 @@ Global Symbols
 <P><STRONG><a name="[c8]"></a>nrf24_auto_retr_delay</STRONG> (Thumb, 36 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_auto_retr_delay))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_auto_retr_delay &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1406,8 +1407,8 @@ Global Symbols
 <P><STRONG><a name="[c9]"></a>nrf24_auto_retr_limit</STRONG> (Thumb, 34 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_auto_retr_limit))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_auto_retr_limit &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1415,8 +1416,8 @@ Global Symbols
 <P><STRONG><a name="[d3]"></a>nrf24_clear_max_rt</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_clear_max_rt))
 <BR><BR>[Stack]<UL><LI>Max Depth = 136<LI>Call Chain = nrf24_clear_max_rt &rArr; nrf24_r_status &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
-<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<BR>[Calls]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
+<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_init
 <LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
@@ -1425,10 +1426,10 @@ Global Symbols
 <P><STRONG><a name="[d1]"></a>nrf24_clear_rx_dr</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_clear_rx_dr))
 <BR><BR>[Stack]<UL><LI>Max Depth = 136<LI>Call Chain = nrf24_clear_rx_dr &rArr; nrf24_r_status &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
-<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<BR>[Calls]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
+<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
 </UL>
-<BR>[Called By]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
+<BR>[Called By]<UL><LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_receive
 <LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_init
 <LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1436,8 +1437,8 @@ Global Symbols
 <P><STRONG><a name="[d2]"></a>nrf24_clear_tx_ds</STRONG> (Thumb, 32 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_clear_tx_ds))
 <BR><BR>[Stack]<UL><LI>Max Depth = 136<LI>Call Chain = nrf24_clear_tx_ds &rArr; nrf24_r_status &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
-<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<BR>[Calls]<UL><LI><a href="#[e1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_status
+<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_init
 <LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
@@ -1446,8 +1447,8 @@ Global Symbols
 <P><STRONG><a name="[c2]"></a>nrf24_data_rate</STRONG> (Thumb, 62 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_data_rate))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_data_rate &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1455,8 +1456,8 @@ Global Symbols
 <P><STRONG><a name="[c6]"></a>nrf24_dpl</STRONG> (Thumb, 46 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_dpl))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_dpl &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1464,41 +1465,42 @@ Global Symbols
 <P><STRONG><a name="[c7]"></a>nrf24_en_ack_pld</STRONG> (Thumb, 44 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_en_ack_pld))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_en_ack_pld &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
 
-<P><STRONG><a name="[e4]"></a>nrf24_flush_rx</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_flush_rx))
+<P><STRONG><a name="[e5]"></a>nrf24_flush_rx</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_flush_rx))
 <BR><BR>[Stack]<UL><LI>Max Depth = 112<LI>Call Chain = nrf24_flush_rx &rArr; nrf24_w_spec_cmd &rArr; HAL_SPI_Transmit &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_spec_cmd
+<BR>[Calls]<UL><LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_spec_cmd
 <LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;csn_low
 <LI><a href="#[dd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;csn_high
 </UL>
 <BR>[Called By]<UL><LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_init
 </UL>
 
-<P><STRONG><a name="[e6]"></a>nrf24_flush_tx</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_flush_tx))
+<P><STRONG><a name="[e0]"></a>nrf24_flush_tx</STRONG> (Thumb, 20 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_flush_tx))
 <BR><BR>[Stack]<UL><LI>Max Depth = 112<LI>Call Chain = nrf24_flush_tx &rArr; nrf24_w_spec_cmd &rArr; HAL_SPI_Transmit &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_spec_cmd
+<BR>[Calls]<UL><LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_spec_cmd
 <LI><a href="#[de]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;csn_low
 <LI><a href="#[dd]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;csn_high
 </UL>
 <BR>[Called By]<UL><LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_init
+<LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
 <P><STRONG><a name="[c0]"></a>nrf24_init</STRONG> (Thumb, 30 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_init))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_init &rArr; nrf24_pwr_up &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_clear_tx_ds
+<BR>[Calls]<UL><LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
+<LI><a href="#[d2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_clear_tx_ds
 <LI><a href="#[d1]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_clear_rx_dr
 <LI><a href="#[d3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_clear_max_rt
 <LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_pwr_up
-<LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
-<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_rx
+<LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_rx
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1507,8 +1509,8 @@ Global Symbols
 <BR><BR>[Stack]<UL><LI>Max Depth = 184<LI>Call Chain = nrf24_listen &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
 <BR>[Calls]<UL><LI><a href="#[d0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;ce_high
-<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1516,8 +1518,8 @@ Global Symbols
 <P><STRONG><a name="[ca]"></a>nrf24_open_rx_pipe</STRONG> (Thumb, 172 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_open_rx_pipe))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_open_rx_pipe &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1525,7 +1527,7 @@ Global Symbols
 <P><STRONG><a name="[cd]"></a>nrf24_open_tx_pipe</STRONG> (Thumb, 10 bytes, Stack size 0 bytes, nrf24.o(i.nrf24_open_tx_pipe))
 <BR><BR>[Stack]<UL><LI>Max Depth = 120<LI>Call Chain = nrf24_open_tx_pipe &rArr; nrf24_w_reg &rArr; HAL_SPI_Transmit &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1533,13 +1535,13 @@ Global Symbols
 <P><STRONG><a name="[e7]"></a>nrf24_pwr_up</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_pwr_up))
 <BR><BR>[Stack]<UL><LI>Max Depth = 184<LI>Call Chain = nrf24_pwr_up &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[c0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_init
 </UL>
 
-<P><STRONG><a name="[e2]"></a>nrf24_r_reg</STRONG> (Thumb, 56 bytes, Stack size 24 bytes, nrf24.o(i.nrf24_r_reg))
+<P><STRONG><a name="[e3]"></a>nrf24_r_reg</STRONG> (Thumb, 56 bytes, Stack size 24 bytes, nrf24.o(i.nrf24_r_reg))
 <BR><BR>[Stack]<UL><LI>Max Depth = 176<LI>Call Chain = nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
 <BR>[Calls]<UL><LI><a href="#[b4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_SPI_Transmit
@@ -1562,7 +1564,7 @@ Global Symbols
 <LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_pwr_up
 </UL>
 
-<P><STRONG><a name="[e0]"></a>nrf24_r_status</STRONG> (Thumb, 46 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_r_status))
+<P><STRONG><a name="[e1]"></a>nrf24_r_status</STRONG> (Thumb, 46 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_r_status))
 <BR><BR>[Stack]<UL><LI>Max Depth = 128<LI>Call Chain = nrf24_r_status &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
 <BR>[Calls]<UL><LI><a href="#[b2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_SPI_TransmitReceive
@@ -1575,7 +1577,7 @@ Global Symbols
 <LI><a href="#[6f]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;main
 </UL>
 
-<P><STRONG><a name="[e1]"></a>nrf24_receive</STRONG> (Thumb, 54 bytes, Stack size 24 bytes, nrf24.o(i.nrf24_receive))
+<P><STRONG><a name="[e2]"></a>nrf24_receive</STRONG> (Thumb, 54 bytes, Stack size 24 bytes, nrf24.o(i.nrf24_receive))
 <BR><BR>[Stack]<UL><LI>Max Depth = 176<LI>Call Chain = nrf24_receive &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
 <BR>[Calls]<UL><LI><a href="#[b4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_SPI_Transmit
@@ -1590,7 +1592,7 @@ Global Symbols
 <P><STRONG><a name="[c3]"></a>nrf24_set_addr_width</STRONG> (Thumb, 24 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_set_addr_width))
 <BR><BR>[Stack]<UL><LI>Max Depth = 128<LI>Call Chain = nrf24_set_addr_width &rArr; nrf24_w_reg &rArr; HAL_SPI_Transmit &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1598,7 +1600,7 @@ Global Symbols
 <P><STRONG><a name="[c1]"></a>nrf24_set_channel</STRONG> (Thumb, 14 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_set_channel))
 <BR><BR>[Stack]<UL><LI>Max Depth = 128<LI>Call Chain = nrf24_set_channel &rArr; nrf24_w_reg &rArr; HAL_SPI_Transmit &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1606,8 +1608,8 @@ Global Symbols
 <P><STRONG><a name="[c4]"></a>nrf24_set_crc</STRONG> (Thumb, 42 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_set_crc))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_set_crc &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1615,8 +1617,8 @@ Global Symbols
 <P><STRONG><a name="[cb]"></a>nrf24_set_rx_dpl</STRONG> (Thumb, 58 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_set_rx_dpl))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_set_rx_dpl &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1624,8 +1626,8 @@ Global Symbols
 <P><STRONG><a name="[d4]"></a>nrf24_stop_listen</STRONG> (Thumb, 34 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_stop_listen))
 <BR><BR>[Stack]<UL><LI>Max Depth = 184<LI>Call Chain = nrf24_stop_listen &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
@@ -1644,13 +1646,13 @@ Global Symbols
 <P><STRONG><a name="[c5]"></a>nrf24_tx_pwr</STRONG> (Thumb, 42 bytes, Stack size 16 bytes, nrf24.o(i.nrf24_tx_pwr))
 <BR><BR>[Stack]<UL><LI>Max Depth = 192<LI>Call Chain = nrf24_tx_pwr &rArr; nrf24_r_reg &rArr; HAL_SPI_Receive &rArr; HAL_SPI_TransmitReceive &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
-<BR>[Calls]<UL><LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
-<LI><a href="#[e2]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
+<BR>[Calls]<UL><LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_w_reg
+<LI><a href="#[e3]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_r_reg
 </UL>
 <BR>[Called By]<UL><LI><a href="#[be]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;NRF24_Config
 </UL>
 
-<P><STRONG><a name="[e3]"></a>nrf24_w_reg</STRONG> (Thumb, 52 bytes, Stack size 24 bytes, nrf24.o(i.nrf24_w_reg))
+<P><STRONG><a name="[e4]"></a>nrf24_w_reg</STRONG> (Thumb, 52 bytes, Stack size 24 bytes, nrf24.o(i.nrf24_w_reg))
 <BR><BR>[Stack]<UL><LI>Max Depth = 120<LI>Call Chain = nrf24_w_reg &rArr; HAL_SPI_Transmit &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
 <BR>[Calls]<UL><LI><a href="#[b4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_SPI_Transmit
@@ -1678,13 +1680,13 @@ Global Symbols
 <LI><a href="#[e7]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_pwr_up
 </UL>
 
-<P><STRONG><a name="[e5]"></a>nrf24_w_spec_cmd</STRONG> (Thumb, 18 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_w_spec_cmd))
+<P><STRONG><a name="[e6]"></a>nrf24_w_spec_cmd</STRONG> (Thumb, 18 bytes, Stack size 8 bytes, nrf24.o(i.nrf24_w_spec_cmd))
 <BR><BR>[Stack]<UL><LI>Max Depth = 104<LI>Call Chain = nrf24_w_spec_cmd &rArr; HAL_SPI_Transmit &rArr; SPI_EndRxTxTransaction &rArr; SPI_WaitFlagStateUntilTimeout
 </UL>
 <BR>[Calls]<UL><LI><a href="#[b4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;HAL_SPI_Transmit
 </UL>
-<BR>[Called By]<UL><LI><a href="#[e6]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
-<LI><a href="#[e4]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_rx
+<BR>[Called By]<UL><LI><a href="#[e0]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_tx
+<LI><a href="#[e5]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;nrf24_flush_rx
 </UL>
 
 <P><STRONG><a name="[69]"></a>_get_lc_numeric</STRONG> (Thumb, 44 bytes, Stack size 8 bytes, lc_numeric_c.o(locale$$code))

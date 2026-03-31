@@ -69,17 +69,16 @@ static void MX_USART1_UART_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-// --- DANH S¡CH UID CUA 6 SLAVE (Can thay bang UID thuc te) ---
+// --- DANH S√ÅCH UID CUA 6 SLAVE (Can thay bang UID thuc te) ---
 const STM32_UniqueID_t SLAVE_UIDS[7] = {
     {0, 0, 0}, 
     {0x14473932, 0x32363539, 0x00000000}, // UID Slave 1
-    {0x13473130, 0x31313738, 0x00000000}, // UID Slave 2
+    {0x0C473134, 0x31323732, 0x00000000}, // UID Slave 2
     {0x11473932, 0x32363630, 0x00000000}, // UID Slave 3
-    {0x31FFD805, 0x424E3334, 0x67251543}, // UID Slave 4
-    {0x48FF6D06, 0x72675051, 0x12150867}, // UID Slave 5
-    {0x55FF6A06, 0x72675052, 0x81101567}  // UID Slave 6
+    {0x18473035, 0x32363831, 0x00000000}, // UID Slave 4
+    {0x13473130, 0x31313738, 0x00000000}, // UID Slave 5
+    {0x13475130, 0x35413738, 0x00000000}  // UID Slave 6
 };
-
 // --- BIEN TRANG THAI CUA HE THONG ---
 uint32_t lastRecv[7] = {0};
 uint8_t  lastPercent[7] = {0};
@@ -216,14 +215,15 @@ int main(void)
 						nodeWaiting[i] = true;
 						nodeStartTime[i] = now;
 						printedError[i] = false;
-						
+						nrf24_flush_tx();
+						nrf24_transmit_rx_ack_pld(0,(uint8_t*)"OK",2);
 						mPrint("NODE %d | ENABLE | WAIT 30s\r\n", i);
 						
 				} else if (!isPressed && nodeEnabled[i]) {
 						// Just disabled
 						nodeEnabled[i] = false;
 						nodeWaiting[i] = false;
-						
+						nrf24_flush_tx();
 						mPrint("NODE %d | DISABLE\r\n", i);
 				}
 		}
@@ -250,6 +250,7 @@ int main(void)
 						
 						// Update state if node is enabled
 						if (found_id != -1 && nodeEnabled[found_id]) {
+								nrf24_transmit_rx_ack_pld(0, (uint8_t*)"OK", 2);
 								lastRecv[found_id] = now;
 								lastPercent[found_id] = rx_data.battery_percent;
 								nodeWaiting[found_id] = false;
@@ -268,7 +269,6 @@ int main(void)
 											 rx_data.uid_word0, 
 											 rx_data.battery_percent,
 											 lowBatLock[found_id]);
-								nrf24_transmit_rx_ack_pld(0, (uint8_t*)"OK", 2);
 						} else if (found_id == -1 && !nodeEnabled[found_id]) {
 								// ? UNKNOWN UID WARNING
 								mPrint("[WARN] Unknown UID: %08lX-%08lX-%08lX\r\n",
